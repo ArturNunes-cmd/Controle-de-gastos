@@ -1,3 +1,4 @@
+
 name: FinControl CI
 
 on:
@@ -23,6 +24,9 @@ jobs:
 
       - name: Instalar dependências
         run: npm ci
+
+      - name: Analisar código
+        run: npm run lint
 
       - name: Gerar build
         run: npm run build
